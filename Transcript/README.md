@@ -14,6 +14,38 @@ and any warnings are printed in the terminal only.
 
 ---
 
+## ⚡ Quick command (copy-paste, kisi bhi folder se)
+
+Pehle folder mein jao, phir script chalao:
+
+```bash
+cd /Users/ayushgupta/IdeaProjects/LLD_2026/Transcript
+./transcript.py
+```
+
+Script poochega `Enter YouTube or Instagram video URL:`. Link paste karo aur Enter dabao.
+Link seedha bhi de sakte ho (hamesha `"double quotes"` mein):
+
+```bash
+cd /Users/ayushgupta/IdeaProjects/LLD_2026/Transcript
+./transcript.py "https://www.instagram.com/reel/DX7lzTOJ1p6/"
+```
+
+- `cd` sirf **folder** (`.../Transcript`) ke saath lagta hai, `transcript.py` file ke saath nahi.
+- `./transcript.py` ki jagah `.venv/bin/python transcript.py` bhi chalega.
+- `permission denied` aaye to ek baar `chmod +x transcript.py` chalao.
+- Transcript yahan save hota hai:
+  - YouTube   → `/Users/ayushgupta/IdeaProjects/LLD_2026/Transcript/youtube_transcript.txt`
+  - Instagram → `/Users/ayushgupta/IdeaProjects/LLD_2026/Transcript/instagram_transcript.txt`
+
+**Transcript turant dekhna ho to (isi folder mein):**
+```bash
+cat youtube_transcript.txt
+cat instagram_transcript.txt
+```
+
+---
+
 ## 1. Setup (one time)
 
 ```bash

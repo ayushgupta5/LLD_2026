@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/Users/ayushgupta/IdeaProjects/LLD_2026/Transcript/.venv/bin/python
 """
 Video transcript generator for YouTube and Instagram.
 
