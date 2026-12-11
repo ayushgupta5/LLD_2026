@@ -8,14 +8,14 @@
 .env
 
 # AI Job Search: personal data (phone, email, CV, profile) - keep local only, repo is public
-AI Job Search/CLAUDE.md
-AI Job Search/cv/main_example.tex
-AI Job Search/.claude/skills/job-application-assistant/01-candidate-profile.md
-AI Job Search/.claude/skills/job-application-assistant/02-behavioral-profile.md
-AI Job Search/.claude/skills/job-application-assistant/04-job-evaluation.md
-AI Job Search/.claude/skills/job-application-assistant/05-cv-templates.md
-AI Job Search/.claude/skills/job-application-assistant/06-cover-letter-templates.md
-AI Job Search/.claude/skills/job-application-assistant/07-interview-prep.md
-AI Job Search/.claude/skills/job-scraper/search-queries.md
-AI Job Search/.venv/
+AI_Job_Search/CLAUDE.md
+AI_Job_Search/cv/main_example.tex
+AI_Job_Search/.claude/skills/job-application-assistant/01-candidate-profile.md
+AI_Job_Search/.claude/skills/job-application-assistant/02-behavioral-profile.md
+AI_Job_Search/.claude/skills/job-application-assistant/04-job-evaluation.md
+AI_Job_Search/.claude/skills/job-application-assistant/05-cv-templates.md
+AI_Job_Search/.claude/skills/job-application-assistant/06-cover-letter-templates.md
+AI_Job_Search/.claude/skills/job-application-assistant/07-interview-prep.md
+AI_Job_Search/.claude/skills/job-scraper/search-queries.md
+AI_Job_Search/.venv/
 **/__pycache__/
