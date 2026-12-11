@@ -1,0 +1,34 @@
+# Copy to autoapply_data/candidate.yaml and fill in with VERIFIED facts only.
+# The agent never invents a value: anything missing becomes a question for you.
+full_name: Jane Example
+first_name: Jane
+last_name: Example
+email: jane@example.com
+phone: "+00 0000000000"
+location: City, Country
+linkedin: https://linkedin.com/in/example
+github: https://github.com/example
+portfolio: null
+
+citizenship: Country
+authorized_countries: [Country]
+needs_sponsorship_elsewhere: true
+notice_period_days: 30
+
+employers:
+  - {company: Current Co, title: Software Engineer, start: 2022-01-01, end: null, location: City}
+education:
+  - {degree: B.Tech, field: Computer Science, institution: Example University, start_year: 2016, end_year: 2020, grade: "8.0/10"}
+years_experience_override: null   # set only if you want a value other than the one computed from dates
+
+skills_primary: [Java, Go]
+skills_secondary: [Docker]
+languages: [English]
+
+target_titles: [Software Engineer, Backend Engineer]
+preferred_cities: [City]
+acceptable_cities: []
+remote_ok_countries: [Country]
+abroad_countries: []
+
+approved_answers: {}
